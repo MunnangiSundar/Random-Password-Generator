@@ -1,0 +1,120 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.password-container{
+    background-color: #100f0f;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+.password-container h2{
+    color: #fff;
+    margin-bottom: 15px;
+    padding: 20px;
+    text-transform: capitalize;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+.input-container{
+    
+    border: solid 2px #ccc;
+    padding: 10px;
+    border-radius: 8px;
+    padding-bottom: 10px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);  
+}
+.input{
+    padding: 10px;
+    background-color: transparent;
+    outline: none;
+    display: flex;
+    border: none;
+    letter-spacing: 4px;
+    border-radius: 4px;
+    width: 250px;
+    font-size: 26px;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    color: rgb(26, 20, 12);
+
+}
+.input::placeholder{
+    color: #999;
+    font-size: 14px;
+    letter-spacing: 0px;
+}
+.alert-container{
+    position: fixed;
+    width: 300px;
+    height: 40px;
+    background-color: rgb(87, 66, 35);
+    right: 20px;
+    bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    opacity: 0;
+    transition: opacity 4s ease;
+}
+.fa-copy{
+    cursor: pointer;
+    opacity: .3;
+}
+.fa-copy:hover{
+    opacity: 1;
+}
+.fa-copy:active{
+    transform: scale(0.9);
+}
+.btn{
+    padding: 10px 10px;
+    margin: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    background-color: #4CAF50;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    align-items: center;
+}
+.btn:hover{
+    background-color: #45a049;
+}
+.btn:active{
+    transform: scale(0.9);
+}
+.alert-container{
+    position: fixed;
+    width: 300px;
+    height: 40px;
+    background-color: rgb(87, 66, 35);
+    right: 20px;
+    bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    opacity: 0;
+    transition: opacity 4s ease;
+
+}
+
